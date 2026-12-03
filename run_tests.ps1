@@ -11,13 +11,11 @@ $fail = $false
 # Ordem de analise: pacotes -> folhas -> quem as usa -> topo
 $Src = @(
   "src\matrix\matrix_types.vhd",
-  "src\gates\and_gate.vhd", "src\gates\or_gate.vhd", "src\gates\xor_gate.vhd",
   "src\adders\half_adder.vhd", "src\adders\full_adder.vhd",
   "src\adders\ripple_add.vhd", "src\adders\partial_bits_multiplier.vhd",
   "src\top.vhd"
 )
-$Tbs = @("tb_and_gate", "tb_or_gate", "tb_xor_gate",
-         "tb_half_adder", "tb_full_adder", "tb_top")
+$Tbs = @("tb_half_adder", "tb_full_adder", "tb_top")
 
 ghdl -a $Std --workdir=$Work @Src
 if ($LASTEXITCODE -ne 0) { Write-Host "Erro de analise no projeto" -ForegroundColor Red; exit 1 }

@@ -12,7 +12,7 @@
 
 ## Objetivos
 
-Implementar em VHDL um circuito que multiplica duas matrizes 2x2 de números inteiros sem sinal de 4 bits, construindo o circuito aos poucos a partir de blocos simples: portas lógicas, somadores e multiplicador.
+Implementar em VHDL um circuito que multiplica duas matrizes 2x2 de números inteiros sem sinal de 4 bits, construindo o circuito aos poucos a partir de blocos simples: somadores e multiplicador.
 
 ## Descrição
 
@@ -33,12 +33,10 @@ Os módulos são montados em camadas, cada um usando o anterior:
 - `celula`: 2 multiplicadores + 1 somador. Calcula um elemento de C.
 - `top`: 4 células, uma para cada elemento de C.
 
-As portas `and_gate`, `or_gate` e `xor_gate` (vetores de 4 bits) também estão no projeto, com testbench próprio.
-
 Arquivos:
 
 ```
-src/      código VHDL (top.vhd, gates/, adders/, matrix/)
+src/      código VHDL (top.vhd, adders/, matrix/)
 tests/    testbenches
 run_tests.ps1   compila e roda todos os testes com GHDL
 images/   contém as imagens em .svg que pode ser visualizado no navegador
@@ -69,3 +67,6 @@ A = [1 2]    B = [5 6]    C = [19 22]
 Limitação: o resultado tem 8 bits, então valores acima de 255 são cortados. O maior valor possível seria 15*15 + 15*15 = 450, que o circuito devolve como 194 (450 mod 256). Esse caso está no `tb_top`. Além disso, não tratamos entradas negativas.
 
 ## Bibliografia
+1. SIMPLICIO JUNIOR, Marcos Antonio. **PCS3115 - Sistemas Digitais I - VHDL (2) - Estrutura e Sintaxe**. São Paulo: Universidade de São Paulo (USP), [s.d.]. 1 vídeo (27 min 37 s). Disponível em: . Acesso em:https://eaulas.usp.br/portal/video?idItem=24634 12 nov. 2026.
+
+Para a construção deste trabalho foi utilizado ferramentas
