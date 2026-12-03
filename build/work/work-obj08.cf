@@ -1,19 +1,16 @@
 v 4
-file "C:\Users\Aluno\Downloads\trabalho_arq2\" "tests\tb_mostrar.vhd" "bbc7b75802d3386c3170deb04121dd583a693c17" "20261202225357.101":
-  entity tb_mostrar at 1( 0) + 0 on 185;
-  architecture sim of tb_mostrar at 9( 124) + 0 on 186;
-file "C:\Users\Aluno\Downloads\trabalho_arq2\" "tests\tb_full_adder.vhd" "4fcc1b94aa6f012b108727b4057c19cddc82c324" "20261202225228.737":
-  entity tb_full_adder at 1( 0) + 0 on 139;
-  architecture sim of tb_full_adder at 7( 87) + 0 on 140;
+file "C:\Users\gabri\OneDrive\Desktop\trabalho_arq2\" "tests\tb_top.vhd" "a60e3c565885c00fe36c748ecf9ae7caa4a1d5f7" "20261203152753.542":
+  entity tb_top at 1( 0) + 0 on 245;
+  architecture sim of tb_top at 8( 107) + 0 on 246;
+file "C:\Users\gabri\OneDrive\Desktop\trabalho_arq2\" "tests\tb_half_adder.vhd" "95f1ee1fb2c80c7fb034f5997cfac0e22925c676" "20261203152753.175":
+  entity tb_half_adder at 1( 0) + 0 on 241;
+  architecture sim of tb_half_adder at 7( 87) + 0 on 242;
 file "C:\Users\Aluno\Downloads\trabalho_arq2\" "tests\tb_xor_gate.vhd" "c5d32df4b0f40dd649630ee459b2bca02df725b0" "20261202225228.515":
   entity tb_xor_gate at 1( 0) + 0 on 135;
   architecture sim of tb_xor_gate at 7( 85) + 0 on 136;
 file "C:\Users\Aluno\Downloads\trabalho_arq2\" "tests\tb_and_gate.vhd" "3743e0c82aecab89f6eddfe082834a41fe3cb699" "20261202225228.265":
   entity tb_and_gate at 1( 0) + 0 on 131;
   architecture sim of tb_and_gate at 7( 85) + 0 on 132;
-file "C:\Users\Aluno\Downloads\trabalho_arq2\" "src\matrix\matrix_types.vhd" "9308164affa80b5f4f82481ad92f11dfa67d9d26" "20261202225357.070":
-  package matrix_type at 1( 0) + 0 on 165;
-  package matrix_result at 9( 182) + 0 on 166;
 file "C:\Users\Aluno\Downloads\trabalho_arq2\" "src\gates\and_gate.vhd" "fe673032845b00f4cb7a9a9f2977cf9a8f096af4" "20261202225357.072":
   entity and_gate at 1( 0) + 0 on 167;
   architecture operator_and of and_gate at 12( 200) + 0 on 168;
@@ -23,29 +20,32 @@ file "C:\Users\Aluno\Downloads\trabalho_arq2\" "src\gates\or_gate.vhd" "3c19b013
 file "C:\Users\Aluno\Downloads\trabalho_arq2\" "src\gates\xor_gate.vhd" "44ec50ce02405f78f3b393eba941d7c19f12b159" "20261202225357.073":
   entity xor_gate at 1( 0) + 0 on 171;
   architecture operator_xor of xor_gate at 13( 217) + 0 on 172;
-file "C:\Users\Aluno\Downloads\trabalho_arq2\" "src\adders\half_adder.vhd" "d18007308245c7218edf18447c91f5ada9172b75" "20261202225357.073":
-  entity half_adder at 1( 0) + 0 on 173;
-  architecture arch_half_adder of half_adder at 12( 183) + 0 on 174;
-file "C:\Users\Aluno\Downloads\trabalho_arq2\" "src\adders\full_adder.vhd" "ba8c16c815679cf0ad8b9a7ccdd528c4a2642cda" "20261202225357.073":
-  entity full_adder at 1( 0) + 0 on 175;
-  architecture arch_full_adder of full_adder at 12( 187) + 0 on 176;
-file "C:\Users\Aluno\Downloads\trabalho_arq2\" "src\adders\ripple_add.vhd" "ab72070127bf6e6bb1b5bfcca1dc73c193599223" "20261202225357.074":
-  entity ripple_add8 at 1( 0) + 0 on 177;
-  architecture arch_ripple_add of ripple_add8 at 13( 265) + 0 on 178;
-file "C:\Users\Aluno\Downloads\trabalho_arq2\" "src\adders\partial_bits_multiplier.vhd" "f8aa6fd8fb48742b2fb1e0ac14393052ab06f872" "20261202225357.074":
-  entity partial_bits_multiplier at 1( 0) + 0 on 179;
-  architecture arch_multiplier_bits of partial_bits_multiplier at 12( 242) + 0 on 180;
-file "C:\Users\Aluno\Downloads\trabalho_arq2\" "src\top.vhd" "5b413c27f681624a29b2ebae0c7d3ab1252db6b9" "20261202225357.075":
-  entity celula at 1( 0) + 0 on 181;
-  architecture arch_celula of celula at 12( 254) + 0 on 182;
-  entity top at 25( 671) + 0 on 183;
-  architecture arch_top of top at 36( 894) + 0 on 184;
 file "C:\Users\Aluno\Downloads\trabalho_arq2\" "tests\tb_or_gate.vhd" "94d81888711e3da9e32952df584fff494a94e1a5" "20261202225228.410":
   entity tb_or_gate at 1( 0) + 0 on 133;
   architecture sim of tb_or_gate at 7( 84) + 0 on 134;
-file "C:\Users\Aluno\Downloads\trabalho_arq2\" "tests\tb_half_adder.vhd" "95f1ee1fb2c80c7fb034f5997cfac0e22925c676" "20261202225228.626":
-  entity tb_half_adder at 1( 0) + 0 on 137;
-  architecture sim of tb_half_adder at 7( 87) + 0 on 138;
-file "C:\Users\Aluno\Downloads\trabalho_arq2\" "tests\tb_top.vhd" "a60e3c565885c00fe36c748ecf9ae7caa4a1d5f7" "20261202225228.848":
-  entity tb_top at 1( 0) + 0 on 141;
-  architecture sim of tb_top at 8( 107) + 0 on 142;
+file "C:\Users\gabri\OneDrive\Desktop\trabalho_arq2\" "src\matrix\matrix_types.vhd" "9308164affa80b5f4f82481ad92f11dfa67d9d26" "20261203152753.128":
+  package matrix_type at 1( 0) + 0 on 227;
+  package matrix_result at 9( 182) + 0 on 228;
+file "C:\Users\gabri\OneDrive\Desktop\trabalho_arq2\" "src\adders\half_adder.vhd" "d18007308245c7218edf18447c91f5ada9172b75" "20261203152753.131":
+  entity half_adder at 1( 0) + 0 on 229;
+  architecture arch_half_adder of half_adder at 12( 183) + 0 on 230;
+file "C:\Users\gabri\OneDrive\Desktop\trabalho_arq2\" "src\adders\full_adder.vhd" "ba8c16c815679cf0ad8b9a7ccdd528c4a2642cda" "20261203152753.131":
+  entity full_adder at 1( 0) + 0 on 231;
+  architecture arch_full_adder of full_adder at 12( 187) + 0 on 232;
+file "C:\Users\gabri\OneDrive\Desktop\trabalho_arq2\" "src\adders\ripple_add.vhd" "ab72070127bf6e6bb1b5bfcca1dc73c193599223" "20261203152753.132":
+  entity ripple_add8 at 1( 0) + 0 on 233;
+  architecture arch_ripple_add of ripple_add8 at 13( 265) + 0 on 234;
+file "C:\Users\gabri\OneDrive\Desktop\trabalho_arq2\" "src\adders\partial_bits_multiplier.vhd" "f8aa6fd8fb48742b2fb1e0ac14393052ab06f872" "20261203152753.133":
+  entity partial_bits_multiplier at 1( 0) + 0 on 235;
+  architecture arch_multiplier_bits of partial_bits_multiplier at 12( 242) + 0 on 236;
+file "C:\Users\gabri\OneDrive\Desktop\trabalho_arq2\" "src\top.vhd" "5b413c27f681624a29b2ebae0c7d3ab1252db6b9" "20261203152753.133":
+  entity celula at 1( 0) + 0 on 237;
+  architecture arch_celula of celula at 12( 254) + 0 on 238;
+  entity top at 25( 671) + 0 on 239;
+  architecture arch_top of top at 36( 894) + 0 on 240;
+file "C:\Users\gabri\OneDrive\Desktop\trabalho_arq2\" "tests\tb_full_adder.vhd" "4fcc1b94aa6f012b108727b4057c19cddc82c324" "20261203152753.354":
+  entity tb_full_adder at 1( 0) + 0 on 243;
+  architecture sim of tb_full_adder at 7( 87) + 0 on 244;
+file "C:\Users\gabri\OneDrive\Desktop\trabalho_arq2\" "tests\tb_mostrar.vhd" "bbc7b75802d3386c3170deb04121dd583a693c17" "20261203152946.808":
+  entity tb_mostrar at 1( 0) + 0 on 249;
+  architecture sim of tb_mostrar at 9( 124) + 0 on 250;

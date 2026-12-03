@@ -69,4 +69,4 @@ Limitação: o resultado tem 8 bits, então valores acima de 255 são cortados. 
 ## Bibliografia
 1. SIMPLICIO JUNIOR, Marcos Antonio. **PCS3115 - Sistemas Digitais I - VHDL (2) - Estrutura e Sintaxe**. São Paulo: Universidade de São Paulo (USP), [s.d.]. 1 vídeo (27 min 37 s). Disponível em: . Acesso em:https://eaulas.usp.br/portal/video?idItem=24634 12 nov. 2026.
 
-Para a construção deste trabalho foi utilizado ferramentas
+Para a construção deste trabalho foi utilizado ferramentas de Inteligência Artificial para auxiliar na construção de partes do código e para gerar os testes.
