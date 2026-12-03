@@ -1,0 +1,31 @@
+v 4
+file . "..\tests\tb_full_adder.vhd" "4fcc1b94aa6f012b108727b4057c19cddc82c324" "20261202185100.778":
+  entity tb_full_adder at 1( 0) + 0 on 37;
+  architecture sim of tb_full_adder at 7( 87) + 0 on 38;
+file . "..\src\adders\half_adder.vhd" "d18007308245c7218edf18447c91f5ada9172b75" "20261202185100.672":
+  entity half_adder at 1( 0) + 0 on 33;
+  architecture arch_half_adder of half_adder at 12( 183) + 0 on 34;
+file . "..\src\gates\xor_gate.vhd" "44ec50ce02405f78f3b393eba941d7c19f12b159" "20261202182510.916":
+  entity xor_gate at 1( 0) + 0 on 25;
+  architecture operator_xor of xor_gate at 13( 217) + 0 on 26;
+file . "..\src\gates\or_gate.vhd" "3c19b013411360cf9d3fd82ff484f100f6b1f890" "20261202181933.311":
+  entity or_gate at 1( 0) + 0 on 17;
+  architecture operator_or of or_gate at 12( 215) + 0 on 18;
+file . "..\src\gates\and_gate.vhd" "fe673032845b00f4cb7a9a9f2977cf9a8f096af4" "20261202181038.277":
+  entity and_gate at 1( 0) + 0 on 13;
+  architecture operator_and of and_gate at 12( 200) + 0 on 14;
+file . "..\tests\tb_and_gate.vhd" "3743e0c82aecab89f6eddfe082834a41fe3cb699" "20261202181418.080":
+  entity tb_and_gate at 1( 0) + 0 on 15;
+  architecture sim of tb_and_gate at 7( 85) + 0 on 16;
+file . "..\tests\tb_or_gate.vhd" "70bfc55785c00ea6627f35604284133648f2c49a" "20261202181945.537":
+  entity tb_or_gate at 1( 0) + 0 on 19;
+  architecture sim of tb_or_gate at 7( 84) + 0 on 20;
+file . "..\tests\tb_xor_gate.vhd" "c5d32df4b0f40dd649630ee459b2bca02df725b0" "20261202182524.886":
+  entity tb_xor_gate at 1( 0) + 0 on 27;
+  architecture sim of tb_xor_gate at 7( 85) + 0 on 28;
+file . "..\tests\tb_half_adder.vhd" "95f1ee1fb2c80c7fb034f5997cfac0e22925c676" "20261202183306.127":
+  entity tb_half_adder at 1( 0) + 0 on 31;
+  architecture sim of tb_half_adder at 7( 87) + 0 on 32;
+file . "..\src\adders\full_adder.vhd" "ba8c16c815679cf0ad8b9a7ccdd528c4a2642cda" "20261202185100.731":
+  entity full_adder at 1( 0) + 0 on 35;
+  architecture arch_full_adder of full_adder at 12( 187) + 0 on 36;
