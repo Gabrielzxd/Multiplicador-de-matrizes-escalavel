@@ -51,7 +51,7 @@ images/   contém as imagens em .svg que pode ser visualizado no navegador
 
 ## Resultados
 
-Para rodar os testes, na raiz do projeto:
+Para rodar os testes é necessário que tenha instalado em sua máquina o GHD. Na raiz do projeto, rode o seguinte código:
 
 ```
 .\run_tests.ps1
